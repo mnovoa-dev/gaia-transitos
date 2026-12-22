@@ -27,6 +27,7 @@ revision_de_gaia,qué dice de ella el equipo de Gaia,cálculo propio
 conclusion,"resultado final de estas pruebas; si no coincide con cajon, vale este",cálculo propio
 periodo_comprobado_d,días entre tránsitos según TESS y Gaia juntos; vacío si no hay periodo fiable,cálculo propio
 quien_da_ese_periodo,"quién más publica ese periodo, en las fuentes consultadas",cálculo propio
+aviso_de_peso,posibles planetas sin velocidades que descarten una estrella pequeña; vacío en las demás,cálculo propio
 lista_de_gaia,entrega de Gaia en la que aparece,cálculo propio
 prueba_tess,"respuesta a: ¿TESS, otro telescopio, ve la señal?",cálculo propio
 prueba_periodo,respuesta a: ¿El periodo coincide con el de Gaia?,cálculo propio
