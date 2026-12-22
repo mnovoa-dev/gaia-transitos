@@ -1,0 +1,38 @@
+columna,que_es,sale_de
+source_id,número de la estrella en Gaia DR4,gaia_transito
+tic,número de la estrella en el catálogo de TESS,tic
+g_mag,brillo en la banda G de Gaia; más alto es más débil,gaia_estrella
+periodo_gaia_d,días entre tránsitos según Gaia,gaia_transito
+periodo_tess_d,"periodo usado al mirar la curva de TESS, en días",cálculo propio
+hondura_alisada_ppm,"cuánta luz tapa, en partes por millón, en la curva suavizada de TESS",cálculo propio
+hondura_sin_alisar_ppm,lo mismo en la curva sin suavizar; solo medida en parte de la lista,cálculo propio
+cajon,en qué grupo la dejan nuestras comprobaciones; no es un veredicto oficial,cálculo propio
+origen,si ya la había estudiado Gaia u otro antes de nosotros,cálculo propio
+banderas,motivos fuertes en contra que encontramos,cálculo propio
+toi,"número de objeto de interés de TESS, si lo tiene",nasa_toi
+planeta_confirmado,"nombre del planeta ya confirmado, si lo hay",nasa_planetas
+otros_equipos,qué dicen o dónde la nombran las tablas y listas descargadas de otros; vacío no significa que nadie la mirara,cálculo propio
+simbad,nombre en SIMBAD; vacío también si no se ha consultado,simbad
+leo_vetter,"segunda opinión de un comprobador ajeno; marca también el 8 % de los planetas confirmados, así que no decide",cálculo propio
+triceratops,"probabilidad de falsa alarma y de que sea una vecina, según TRICERATOPS",cálculo propio
+falta_comprobar,lo que no se ha podido comprobar y por qué,cálculo propio
+space_dealer,"resultado de las pruebas de otro equipo, con su prueba de imagen; rechaza 5 de sus 12 planetas de control, así que no decide",Zenodo 25082063
+alternos_sin_alisar,tránsitos pares contra impares en la curva sin suavizar; distintos apunta a dos estrellas,cálculo propio
+centroide,si la bajada de luz cae en la estrella o en otro sitio (imágenes de TESS; no separa vecinas a menos de unos 5″),cálculo propio
+pegas,"quién pone alguna objeción, juntando todas las opiniones; «ninguna» no quiere decir que esté comprobada",cálculo propio
+curva,quién hizo la curva de TESS que se ha mirado,cálculo propio
+grupo_en_la_pagina,"la columna cajon dicha en palabras; es la clasificación automática, anterior a la conclusión",cálculo propio
+antes_de_este_trabajo,la columna origen dicha en palabras,cálculo propio
+revision_de_gaia,qué dice de ella el equipo de Gaia,cálculo propio
+conclusion,"resultado final de estas pruebas; si no coincide con cajon, vale este",cálculo propio
+periodo_comprobado_d,días entre tránsitos según TESS y Gaia juntos; vacío si no hay periodo fiable,cálculo propio
+quien_da_ese_periodo,"quién más publica ese periodo, en las fuentes consultadas",cálculo propio
+lista_de_gaia,entrega de Gaia en la que aparece,cálculo propio
+prueba_tess,"respuesta a: ¿TESS, otro telescopio, ve la señal?",cálculo propio
+prueba_periodo,respuesta a: ¿El periodo coincide con el de Gaia?,cálculo propio
+prueba_hondura,respuesta a: ¿La bajada de luz es parecida en los dos telescopios?,cálculo propio
+prueba_tamaño,respuesta a: ¿El tamaño cabe en un planeta?,cálculo propio
+prueba_duración,respuesta a: ¿La duración del tránsito es posible?,cálculo propio
+prueba_gaia,respuesta a: ¿Las medidas de Gaia bajan justo en el tránsito?,cálculo propio
+prueba_dos,respuesta a: ¿Se descarta que sean dos estrellas que se eclipsan?,cálculo propio
+prueba_peso,respuesta a: ¿El objeto pesa menos que una estrella?,cálculo propio
